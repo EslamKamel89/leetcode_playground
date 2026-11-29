@@ -1,0 +1,639 @@
+problems i solved ---------------------------------------
+Valid Anagram
+Contains Duplicate
+Group Anagrams
+Top K Frequent Elements
+Ransom Note
+Two Sum
+Two Sum II
+3Sum
+Subarray Sum Equals K
+Continuous Subarray Sum
+Linked List Cycle
+Remove Duplicates from Sorted Array
+4Sum
+Linked List Cycle II
+Remove Duplicates (II)
+Container With Most Water
+Happy Number
+Remove Element
+Trapping Rain Water
+Find the Duplicate Number
+Merge Sorted Array
+Valid Palindrome
+Middle of Linked List (ADD)
+Sort Colors
+Valid Palindrome II
+Palindrome Linked List
+Move Zeroes
+Sum of Square Numbers
+Two Sum IV
+Partition List
+Remove Duplicates (Linked List I, II)
+3Sum Smaller
+String Compression
+K-diff Pairs
+Reverse String (I, II)
+Intersection of Two Linked Lists
+Reverse Vowels
+Maximum Average Subarray I
+Permutation in String
+Longest Substring Without Repeating Characters
+Longest Repeating Character Replacement
+Fruit Into Baskets
+Longest Substring with At Most K Distinct Characters
+Minimum Size Subarray Sum
+Find All Anagrams in a String
+Valid Parentheses
+Min Stack
+Baseball Game
+Simplify Path
+Longest Valid Parentheses
+Daily Temperatures
+Next Greater Element I 
+Online Stock Span
+Remove K Digits
+Asteroid Collision
+Validate Stack Sequences
+Decode String
+Evaluate Reverse Polish Notation
+Basic Calculator II
+Binary Search
+Search Insert Position
+Search a 2D Matrix
+Find First and Last Position of Element in Sorted Array
+Find K Closest Elements 
+Find Right Interval
+Search in Rotated Sorted Array
+Find Minimum in Rotated Sorted Array
+Sqrt(x) 
+First Bad Version
+Valid Perfect Square
+Same Tree
+Invert Binary Tree
+Maximum Depth of Binary Tree 
+Balanced Binary Tree
+Diameter of Binary Tree
+Symmetric Tree
+Path Sum
+Path Sum II
+Binary Tree Level Order Traversal
+Binary Tree Right Side View
+Minimum Depth of Binary Tree
+Validate Binary Search Tree
+Kth Smallest Element in a BST
+Lowest Common Ancestor of a BST
+Lowest Common Ancestor of a Binary Tree
+House Robber III
+Number of Islands
+Clone Graph
+Rotting Oranges
+Graph Valid Tree
+Course Schedule
+Number of Provinces
+Climbing Stairs
+House Robber
+Unique Paths
+Minimum Path Sum
+Edit Distance
+Coin Change
+Longest Increasing Subsequence
+
+problems to copy ---------------------------------------
+Valid Anagram
+Contains Duplicate
+Group Anagrams
+Top K Frequent Elements
+Ransom Note
+Two Sum
+Two Sum II
+3Sum
+Subarray Sum Equals K
+Continuous Subarray Sum
+Linked List Cycle
+Remove Duplicates from Sorted Array
+4Sum
+Linked List Cycle II
+Remove Duplicates (II)
+Container With Most Water
+Happy Number
+Remove Element
+Trapping Rain Water
+Find the Duplicate Number
+Merge Sorted Array
+Valid Palindrome
+Middle of Linked List (ADD)
+Sort Colors
+Valid Palindrome II
+Palindrome Linked List
+Move Zeroes
+Sum of Square Numbers
+Two Sum IV
+Partition List
+Remove Duplicates (Linked List I, II)
+3Sum Smaller
+String Compression
+K-diff Pairs
+Reverse String (I, II)
+Intersection of Two Linked Lists
+Reverse Vowels
+Maximum Average Subarray I
+Permutation in String
+Longest Substring Without Repeating Characters
+Longest Repeating Character Replacement
+Fruit Into Baskets
+Longest Substring with At Most K Distinct Characters
+Minimum Size Subarray Sum
+Find All Anagrams in a String
+Valid Parentheses
+Min Stack
+Baseball Game
+Simplify Path
+Longest Valid Parentheses
+Daily Temperatures
+Next Greater Element I 
+Online Stock Span
+Remove K Digits
+Asteroid Collision
+Validate Stack Sequences
+Decode String
+Evaluate Reverse Polish Notation
+Basic Calculator II
+Binary Search
+Search Insert Position
+Search a 2D Matrix
+Find First and Last Position of Element in Sorted Array
+Find K Closest Elements 
+Find Right Interval
+Search in Rotated Sorted Array
+Find Minimum in Rotated Sorted Array
+Sqrt(x) 
+First Bad Version
+Valid Perfect Square
+Same Tree
+Invert Binary Tree
+Maximum Depth of Binary Tree 
+Balanced Binary Tree
+Diameter of Binary Tree
+Symmetric Tree
+Path Sum
+Path Sum II
+Binary Tree Level Order Traversal
+Binary Tree Right Side View
+Minimum Depth of Binary Tree
+Validate Binary Search Tree
+Kth Smallest Element in a BST
+Lowest Common Ancestor of a BST
+Lowest Common Ancestor of a Binary Tree
+House Robber III
+Number of Islands
+Clone Graph
+Rotting Oranges
+Graph Valid Tree
+Course Schedule
+Number of Provinces
+Climbing Stairs
+House Robber
+Unique Paths
+Minimum Path Sum
+Edit Distance
+Coin Change
+Longest Increasing Subsequence
+
+revision on previously solved problems ---------------------------------------
+Contains Duplicate
+Two Sum
+Two Sum II
+Top K Frequent Elements
+Subarray Sum Equals K
+3Sum
+Continuous Subarray Sum
+Ransom Note
+Linked List Cycle
+Remove Duplicates from Sorted Array
+Linked List Cycle II
+4Sum
+Container With Most Water
+Remove Duplicates (II)
+Happy Number
+Remove Element
+Valid Anagram
+Find the Duplicate Number
+Trapping Rain Water
+Group Anagrams
+Valid Palindrome
+Merge Sorted Array
+Ransom Note
+Middle of Linked List
+Sort Colors
+Valid Anagram
+Palindrome Linked List
+Valid Palindrome II
+Group Anagrams
+Move Zeroes
+Sum of Square Numbers
+Contains Duplicate
+Partition List
+Two Sum IV
+Valid Anagram
+3Sum Smaller
+Remove Duplicates (Linked List I, II)
+Ransom Note
+String Compression
+K-diff Pairs
+Contains Duplicate
+Reverse String (I, II)
+Top K Frequent Elements
+Subarray Sum Equals K
+Two Sum
+Intersection of Two Linked Lists
+Reverse Vowels
+Contains Duplicate
+Group Anagrams
+Valid Anagram
+Ransom Note
+Contains Duplicate
+Two Sum
+Maximum Average Subarray I
+Permutation in String
+Longest Substring Without Repeating Characters
+Contains Duplicate
+Longest Repeating Character Replacement
+Fruit Into Baskets
+Longest Substring with At Most K Distinct Characters
+Contains Duplicate
+Minimum Size Subarray Sum
+Find All Anagrams in a String
+Continuous Subarray Sum
+Find the Duplicate Number
+Trapping Rain Water
+Linked List Cycle
+Linked List Cycle II
+4Sum
+Remove Duplicates (II)
+Container With Most Water
+Happy Number
+Remove Element
+Subarray Sum Equals K 
+Top K Frequent Elements
+Subarray Sum Equals K
+Continuous Subarray Sum
+Longest Repeating Character Replacement
+Longest Substring Without Repeating Characters
+Find All Anagrams in a String
+Permutation in String
+Fruit Into Baskets
+Longest Substring with At Most K Distinct Characters
+Minimum Size Subarray Sum
+Daily Temperatures
+Online Stock Span
+Decode String
+Longest Valid Parentheses
+Remove K Digits
+Search a 2D Matrix
+Find First and Last Position of Element in Sorted Array
+Find K Closest Elements
+Binary Search
+Search in Rotated Sorted Array
+Find Minimum in Rotated Sorted Array
+Same Tree
+Invert Binary Tree
+Continuous Subarray Sum
+Subarray Sum Equals K
+Diameter of Binary Tree
+Balanced Binary Tree
+Symmetric Tree
+Maximum Depth of Binary Tree
+Find Right Interval
+Valid Perfect Square
+Binary Tree Level Order Traversal
+Path Sum II
+Binary Tree Right Side View
+Minimum Depth of Binary Tree
+Path Sum
+Asteroid Collision
+Basic Calculator II
+Validate Stack Sequences
+Evaluate Reverse Polish Notation
+Next Greater Element I
+Search Insert Position
+First Bad Version
+Sqrt(x)
+Min Stack
+Simplify Path
+Baseball Game
+Search a 2D Matrix
+Find First and Last Position of Element in Sorted Array
+Find K Closest Elements
+Binary Search
+Search in Rotated Sorted Array
+Find Minimum in Rotated Sorted Array
+Decode String
+Online Stock Span
+Lowest Common Ancestor of a Binary Tree
+House Robber III
+Validate Binary Search Tree
+Kth Smallest Element in a BST
+Lowest Common Ancestor of a BST
+Path Sum II
+Binary Tree Right Side View
+Minimum Depth of Binary Tree
+Path Sum
+Linked List Cycle II
+Online Stock Span
+Trapping Rain Water
+Binary Tree Level Order Traversal
+Symmetric Tree
+Diameter of Binary Tree
+Two Sum II
+Fruit Into Baskets
+Lowest Common Ancestor of a Binary Tree
+Validate Binary Search Tree
+Kth Smallest Element in a BST
+Find Right Interval
+Happy Number
+Search Insert Position
+Merge Sorted Array
+Top K Frequent Elements
+Remove Duplicates from Sorted Array
+Move Zeroes
+Longest Repeating Character Replacement
+Find K Closest Elements 
+House Robber III
+Move Zeroes
+Longest Substring with At Most K Distinct Characters
+Valid Perfect Square
+Invert Binary Tree
+Symmetric Tree
+Rotting Oranges
+Linked List Cycle
+Valid Palindrome II
+Min Stack
+Find Right Interval
+First Bad Version
+Path Sum
+Remove Element
+Valid Palindrome
+Next Greater Element I
+Search a 2D Matrix
+First Bad Version
+Binary Tree Right Side View
+Group Anagrams
+Daily Temperatures
+Asteroid Collision
+Find First and Last Position of Element in Sorted Array
+Same Tree
+Lowest Common Ancestor of a Binary Tree
+Valid Anagram
+Remove Duplicates from Sorted Array
+Merge Sorted Array
+Longest Substring Without Repeating Characters
+Longest Valid Parentheses
+House Robber III
+Ransom Note
+Longest Substring with At Most K Distinct Characters
+Find All Anagrams in a String
+Next Greater Element I 
+Find Minimum in Rotated Sorted Array
+Invert Binary Tree
+Remove Duplicates (Linked List I, II)
+Baseball Game
+Evaluate Reverse Polish Notation
+Basic Calculator II
+Sum of Square Numbers
+Balanced Binary Tree
+Binary Tree Right Side View
+Trapping Rain Water
+Middle of Linked List (ADD)
+Find Minimum in Rotated Sorted Array
+4Sum
+K-diff Pairs
+Maximum Average Subarray I
+Find the Duplicate Number
+Binary Search
+House Robber III
+Palindrome Linked List
+Maximum Depth of Binary Tree
+Sqrt(x) 
+Permutation in String
+Search in Rotated Sorted Array
+Number of Islands
+Valid Palindrome II
+Validate Stack Sequences
+Unique Paths
+K-diff Pairs
+Evaluate Reverse Polish Notation
+Minimum Path Sum
+Minimum Size Subarray Sum
+Find K Closest Elements 
+Sqrt(x) 
+Two Sum IV
+Validate Binary Search Tree
+Minimum Path Sum
+Sort Colors
+Two Sum IV
+Edit Distance
+Minimum Size Subarray Sum
+Baseball Game
+Find First and Last Position of Element in Sorted Array
+Evaluate Reverse Polish Notation
+Path Sum II
+House Robber
+Search Insert Position
+Valid Perfect Square
+Unique Paths
+Contains Duplicate
+Maximum Average Subarray I
+Find Right Interval
+Move Zeroes
+3Sum Smaller
+Asteroid Collision
+Valid Palindrome
+Maximum Depth of Binary Tree 
+Lowest Common Ancestor of a BST
+Next Greater Element I 
+Search a 2D Matrix
+Longest Increasing Subsequence
+Fruit Into Baskets
+Daily Temperatures
+Validate Stack Sequences
+Remove Duplicates (II)
+Partition List
+String Compression
+4Sum
+K-diff Pairs
+Reverse String (I, II)
+Remove K Digits
+Balanced Binary Tree
+House Robber III
+Permutation in String
+Valid Parentheses
+Minimum Depth of Binary Tree
+Find All Anagrams in a String
+Kth Smallest Element in a BST
+Course Schedule
+Top K Frequent Elements
+Online Stock Span
+Find K Closest Elements 
+Linked List Cycle
+Valid Palindrome II
+Same Tree
+Continuous Subarray Sum
+Trapping Rain Water
+Middle of Linked List (ADD)
+Binary Search
+Binary Tree Right Side View
+Climbing Stairs
+Two Sum II
+Invert Binary Tree
+Number of Provinces
+Container With Most Water
+Clone Graph
+Rotting Oranges
+Reverse Vowels
+Min Stack
+Subarray Sum Equals K
+Longest Repeating Character Replacement
+Simplify Path
+3Sum
+Linked List Cycle II
+Binary Tree Level Order Traversal
+Ransom Note
+Merge Sorted Array
+Intersection of Two Linked Lists
+Happy Number
+Remove Duplicates (Linked List I, II)
+Search in Rotated Sorted Array
+Valid Anagram
+Remove Element
+Find the Duplicate Number
+Palindrome Linked List
+Number of Islands
+Coin Change
+Longest Substring Without Repeating Characters
+First Bad Version
+Symmetric Tree
+Decode String
+Diameter of Binary Tree
+Path Sum
+Longest Substring with At Most K Distinct Characters
+Sqrt(x) 
+Lowest Common Ancestor of a Binary Tree
+Remove Duplicates from Sorted Array
+Find Minimum in Rotated Sorted Array
+Validate Binary Search Tree
+Group Anagrams
+Basic Calculator II
+Graph Valid Tree
+Two Sum
+Sum of Square Numbers
+Longest Valid Parentheses
+Minimum Path Sum
+Baseball Game
+Same Tree
+Number of Islands
+Fruit Into Baskets
+Longest Substring with At Most K Distinct Characters
+Simplify Path
+Move Zeroes
+Find Right Interval
+Symmetric Tree
+Next Greater Element I 
+Valid Perfect Square
+Path Sum
+Valid Palindrome II
+Path Sum
+Unique Paths
+Basic Calculator II
+Binary Search
+Path Sum II
+Container With Most Water
+Merge Sorted Array
+Middle of Linked List (ADD)
+Valid Palindrome
+Longest Repeating Character Replacement
+Minimum Size Subarray Sum
+Trapping Rain Water
+Sum of Square Numbers
+Online Stock Span
+String Compression
+Sqrt(x)
+String Compression
+Number of Provinces
+Reverse String
+House Robber
+Ransom Note
+Min Stack
+Merge Sorted Array  
+Minimum Depth of Binary Tree
+Remove Duplicates (II)
+Online Stock Span
+Subarray Sum Equals K
+Asteroid Collision
+Linked List Cycle
+Balanced Binary Tree
+Diameter of Binary Tree
+Binary Tree Right Side View
+Search Insert Position
+Balanced Binary Tree
+Reverse String II
+Find First and Last Position of Element in Sorted Array
+Find the Duplicate Number
+Daily Temperatures
+Valid Parentheses
+Rotting Oranges
+Remove K Digits
+Maximum Depth of Binary Tree 
+Decode String
+Find K Closest Elements 
+Find Right Interval
+Find First and Last Position of Element in Sorted Array
+Find All Anagrams in a String
+Next Greater Element I 
+Palindrome Linked List
+Graph Valid Tree
+Continuous Subarray Sum
+Validate Stack Sequences
+Sort Colors
+Remove K Digits
+Binary Tree Level Order Traversal
+Climbing Stairs
+Linked List Cycle II
+Find Minimum in Rotated Sorted Array
+Permutation in String
+Course Schedule
+Two Sum
+Lowest Common Ancestor of a Binary Tree
+Remove Element
+Minimum Path Sum
+Partition List
+Longest Increasing Subsequence
+Find the Duplicate Number
+Course Schedule
+Search in Rotated Sorted Array
+Longest Increasing Subsequence
+Remove Duplicates from Sorted Array
+Intersection of Two Linked Lists
+Search a 2D Matrix
+First Bad Version
+Subarray Sum Equals K
+Path Sum
+Group Anagrams
+Happy Number
+Remove Duplicates (Linked List I, II)
+Course Schedule
+Two Sum II
+4Sum
+String Compression
+Path Sum
+Longest Substring Without Repeating Characters
+Clone Graph
+Find the Duplicate Number
+Find K Closest Elements 
+Valid Anagram
+Subarray Sum Equals K
+Intersection of Two Linked Lists
+Remove K Digits
+Kth Smallest Element in a BST
+Lowest Common Ancestor of a Binary Tree
+//
