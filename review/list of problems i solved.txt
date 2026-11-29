@@ -100,38 +100,6 @@ Coin Change
 Longest Increasing Subsequence
 
 problems to copy ---------------------------------------
-Valid Anagram
-Contains Duplicate
-Group Anagrams
-Top K Frequent Elements
-Ransom Note
-Two Sum
-Two Sum II
-3Sum
-Subarray Sum Equals K
-Continuous Subarray Sum
-Linked List Cycle
-Remove Duplicates from Sorted Array
-4Sum
-Linked List Cycle II
-Remove Duplicates (II)
-Container With Most Water
-Happy Number
-Remove Element
-Trapping Rain Water
-Find the Duplicate Number
-Merge Sorted Array
-Valid Palindrome
-Middle of Linked List (ADD)
-Sort Colors
-Valid Palindrome II
-Palindrome Linked List
-Move Zeroes
-Sum of Square Numbers
-Two Sum IV
-Partition List
-Remove Duplicates (Linked List I, II)
-3Sum Smaller
 String Compression
 K-diff Pairs
 Reverse String (I, II)
